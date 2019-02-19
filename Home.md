@@ -1,5 +1,5 @@
 # Welcome to the Rising World Server GUI wiki!
-
+![](https://github.com/stuvik/RisingWorldServerGUI/blob/master/Screen2.png)
 ## Development To Do:
 * Automated/Scheduled restarting of the server after a certain amount of time
 * Easy Start/Stop of a server
