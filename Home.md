@@ -12,9 +12,10 @@ At this stage the GUI is a prettied up command line interface.
 
 ## Development To Do:
 * Do something with the **server.properties** file
+* Easy Start/Stop of a server
+* Plugin handling
 * Automated/Scheduled restarting of the server after a certain amount of time (to be restarted every 24 hours)
 * Scheduled restart in-game notifications to warn players
-* Easy Start/Stop of a server
 * Automated backups of the server world with in-game notifications
 * Stored server logs
 * Replace TDosCommand with a cross-platform equivalent (necessary for cross-platform)
